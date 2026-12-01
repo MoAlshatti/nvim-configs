@@ -26,3 +26,4 @@ sudo rm -rf /opt/nvim-linux-x86_64
 sudo tar -C /opt -xzf nvim-linux-x86_64.tar.gz
 ```
 Then run: `export PATH="$PATH:/opt/nvim-linux-x86_64/bin"`
+and : `sudo ln -s /opt/nvim-linux-x86_64/bin/nvim /usr/local/bin/nvim`
