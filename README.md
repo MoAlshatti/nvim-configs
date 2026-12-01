@@ -25,5 +25,5 @@ curl -LO https://github.com/neovim/neovim/releases/latest/download/nvim-linux-x8
 sudo rm -rf /opt/nvim-linux-x86_64
 sudo tar -C /opt -xzf nvim-linux-x86_64.tar.gz
 ```
-Then run: `export PATH="$PATH:/opt/nvim-linux-x86_64/bin"`
+Then run: `export PATH="$PATH:/opt/nvim-linux-x86_64/bin"` <br>
 and : `sudo ln -s /opt/nvim-linux-x86_64/bin/nvim /usr/local/bin/nvim`
